@@ -14,7 +14,7 @@
 
 ## Multimodal / agents (blog-only releases worth tracking)
 - Kimi-VL (small open VLM) — https://arxiv.org/abs/2504.07491
-- Kimi-Audio — https://arxiv.org/abs/2504.18425 ⚠︎
+- Kimi-Audio — https://arxiv.org/abs/2504.18425
 - Kimi-Researcher, Kimi K2 Thinking — blog posts on https://www.kimi.ai/blog/ (the "useful" posts there are the K2/K2-Thinking/K3 release notes + Kimi Linear/MoBA announcements; the rest is product)
 
 ## Reading notes
