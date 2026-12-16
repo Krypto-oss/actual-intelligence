@@ -18,6 +18,6 @@
 ## Surveys / adjacent
 - Small Language Models Can Still Pack a Punch: A Living Survey (302 works, updated 2026) — https://arxiv.org/abs/2501.05465 · https://github.com/w601sxs/slm-living-survey
 - Efficient Inference for Edge LLMs: A Survey (Tsinghua Sci. & Tech.) — https://www.sciopen.com/article/10.26599/TST.2025.9010166
-- MobileLLM (Meta) — https://arxiv.org/abs/2402.14905 ⚠︎
-- MobileDiffusion (DeepMind, on-device diffusion) — https://arxiv.org/abs/2311.18817 ⚠︎
-- SmolLM (HuggingFace) — https://arxiv.org/abs/2502.02737 ⚠︎
+- MobileLLM (Meta) — https://arxiv.org/abs/2402.14905
+- MobileDiffusion (DeepMind, on-device diffusion) — https://arxiv.org/abs/2311.16567
+- SmolLM2 (HuggingFace) — https://arxiv.org/abs/2502.02737

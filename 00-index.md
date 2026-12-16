@@ -18,4 +18,4 @@ attention, MoE, MoR, edge models, efficient inference/training, compression)
 - 10-slms-edge.md — Gemma 3n E2B/E4B, Ministral, MobileDiffusion, SLM surveys
 - 11-inference-training-compression.md — speculative decoding, KV cache, quantization/pruning/distillation, optimizers, scaling laws
 
-Note: entries marked ⚠︎ were added from memory, not re-verified this session — double-check the arXiv ID when you open them.
+Note: every arXiv link in these files was verified against arxiv.org on 2026-12-16.
